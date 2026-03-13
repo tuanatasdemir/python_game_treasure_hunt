@@ -1,0 +1,2 @@
+Programı çalıştırmak için "python main.py"
+"tkinter" kütüphanesini kullandım.
